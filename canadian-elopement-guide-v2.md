@@ -1408,6 +1408,735 @@ Call to action: direct to a contact form or booking link.
 
 ---
 
+# PART SEVEN: WHAT TO WEAR (BY REGION AND SEASON)
+
+This section exists because eloping couples search for this obsessively and almost every
+existing resource gives generic bridal fashion advice that ignores the actual conditions
+of an outdoor elopement in Canada. Venue matters. Season matters. What you wear will
+directly affect both how comfortable you are and how every photograph looks.
+
+## Canadian Rockies (Summer: June to September)
+
+The wind on a ridgeline at 2,000 metres is stronger than it looks. The light at Moraine
+Lake at sunrise is cold, even in July. These are not atmospheric side notes. They are
+practical facts that determine what you should wear.
+
+**For the person in a dress or gown:**
+Lightweight, flowing fabrics photograph beautifully against the turquoise water and peak
+backdrops. Chiffon, georgette, and silk charmeuse move in mountain wind in a way that
+creates natural movement in images. Heavy fabrics like mikado, duchess satin, and heavy
+lace do not breathe well at elevation and look stiff in the photos. Avoid long trains
+on any location that requires hiking. A simple, elegant silhouette works in every
+Rockies location. A ballgown does not.
+
+Colour: white and ivory against turquoise glacier water and grey granite peaks is a
+classic combination for a reason. Soft blush and champagne also read beautifully.
+Saturated colour (red, cobalt, emerald) creates a very different but equally striking look.
+
+**For the person in a suit or jacket:**
+The Rockies suit look is relaxed tailoring, not black-tie. A well-fitted suit in a neutral
+(slate, navy, grey, tan, deep green) works at every location. Leave the tails at home.
+A blazer over a simple shirt with no tie photographs better than a full formal look in
+an outdoor environment, because the formality contrast is too sharp against raw landscape.
+
+**Footwear:** This is the most overlooked element. If the ceremony location requires hiking
+of any kind, both partners need footwear they can actually walk in. A solution that works
+well: hiking shoes to the location, change into ceremony shoes at the spot if the shoes are
+important for the photos. Most photographers will shoot close enough that footwear is
+not always in frame anyway. Discuss this with your photographer in advance.
+
+**Layers:** Sunrise ceremonies in the Rockies are cold in every month from September
+through June. Bring a coat, a wrap, or a blazer. The photographer will tell you when
+it is time to remove them for specific shots. You will be glad you have them for the
+rest of the day.
+
+## Canadian Rockies (Winter: December to March)
+
+Winter Rockies elopements produce photographs that look completely unlike summer images.
+White snow, frosted trees, the glacier blue of a partially frozen lake. The visual
+palette is monochromatic and dramatic.
+
+The practical reality: it is cold. Temperature at ceremony location can be -15C to -25C
+in January. Wind chill makes it colder. The ceremony itself will be 10 to 20 minutes.
+The full photography session will be 1 to 4 hours. You need real cold-weather gear.
+
+The approach that works: wear the full winter outfit (long insulated coat, gloves, scarf,
+proper boots) for outdoor movement shots and environmental portraits. Remove the coat for
+ceremony close-up shots. Have a plan to return to warm accommodation between location
+changes.
+
+A long, dramatic coat or cape worn over a dress or suit can become part of the visual
+look rather than just practical protection. The coat does not need to hide. It can be
+the statement.
+
+**Footwear:** Flat, insulated, waterproof boots are the only option in actual winter
+conditions. Heels on ice and packed snow are a fall risk, not a fashion choice.
+
+## Tofino (Summer: June to September)
+
+Sand, wind, and bare feet. This is the visual of a summer Tofino elopement. Ceremony
+on the beach means sand will be everywhere. Dresses with significant trains or delicate
+beading at ground level will collect sand, get wet, and potentially get damaged.
+
+The look that works best: a flowy, lightweight dress with a hem that clears the ground
+by at least a few centimetres, or a shorter ceremony dress (knee to midi length). Boho
+and romantic silhouettes are the dominant aesthetic of Tofino photography for a reason:
+they suit the landscape. Structured ballgowns look staged against a driftwood beach.
+
+Shoes are genuinely optional. Barefoot on the sand photographs beautifully. If shoes are
+worn, something flat and easy to remove works best.
+
+Wind is constant on exposed beaches. Long, loose hair will be everywhere in the photos.
+This is a feature, not a problem, if embraced. If it is not embraced, the hairstyle needs
+to account for wind (braids, half-up styles with enough product to hold).
+
+## Tofino (Storm Season: October to February)
+
+This is where the more dramatic wardrobe choices come in. Storm-season Tofino images are
+moody, raw, and atmospheric. The wardrobe should match.
+
+A long dark coat worn over a simple dress or suit creates powerful silhouettes against
+white water and grey sky. Waterproof or water-resistant fabrics are worth seeking. The
+couple will likely get wet. Plan for this. The wetness is often what makes the images.
+
+This is also when hats become an option. A wide-brim hat against a storm backdrop with
+waves behind it is a very specific look that photographs extremely well and is almost
+impossible to achieve anywhere else in Canada.
+
+Footwear: waterproof boots that can handle wet sand and rocks. Non-negotiable.
+
+## British Columbia Rainforest and Forest Locations
+
+Old-growth forest ceremonies in Squamish, Tofino's rainforest trails, or Avatar Grove in
+Port Renfrew have a specific light quality: filtered, soft, green-tinted, and even in
+any weather. Almost any colour works. Earth tones (cream, ivory, sage, terracotta, deep
+green, rust) read exceptionally well against the forest palette.
+
+Practical note: forest floors are uneven, root-crossed, and often damp. Footwear that is
+comfortable on uneven terrain is essential.
+
+## Quebec City (Old Quebec)
+
+Old Quebec is the one location in this guide where more formal and structured silhouettes
+genuinely work outdoors. The architecture is the backdrop. Fitted, classic gowns with
+clean lines suit the stone buildings and cobblestone streets. Ornate fabrics and detailed
+embellishments read well against historic stone.
+
+Footwear caveat: heels on centuries-old cobblestones are an ankle injury waiting to happen.
+Block heels with ankle support, or a heel change between shots, is a practical approach.
+Many couples bring a second pair of shoes and swap for the walking shots.
+
+Winter Old Quebec is extraordinary. A bridal coat in white, ivory, or champagne over the
+dress, with the snow-dusted cobblestones, Chateau Frontenac lit behind you, is one of the
+most visually striking elopement looks available anywhere in Canada.
+
+## Atlantic Canada (Nova Scotia, PEI, Newfoundland)
+
+The Atlantic coast is wind-dominated and the colour palette is dramatic: red granite, grey
+Atlantic, weathered wood, white lighthouse, fishing-boat colours. Both high contrast and
+monochromatic looks work well here.
+
+Peggy's Cove specifically: the granite boulders are irregular and require careful movement.
+Heels are not possible. Flat or low-heel footwear with grip is essential. The boulders
+themselves can be wet from spray.
+
+Newfoundland's Gros Morne and coastal locations: layers are essential. Coastal
+Newfoundland weather is genuinely unpredictable. A packable rain layer that does not
+ruin the look of the rest of the outfit is a practical necessity.
+
+---
+
+# PART EIGHT: THE WEATHER BACKUP PLAN
+
+No other elopement guide tells you this. Weather in Canada is unpredictable and outdoor
+elopements, particularly in mountain and coastal environments, will at some point face
+conditions that make the primary location either inaccessible, dangerous, or visually
+unusable. Every couple planning an outdoor elopement in Canada needs a named backup
+location agreed upon with their photographer before the day.
+
+Below are specific backup plans for the highest-demand primary locations.
+
+## Canadian Rockies Backups
+
+**Primary: Moraine Lake**
+If fog, cloud, or heavy rain closes the view:
+- Grassi Lakes (Canmore): entirely different visual tone but equally striking turquoise
+  water, 30 minutes from Moraine. Less elevation-dependent for clear conditions.
+- Lake Minnewanka: large lake with different character, less crowd-dependent, dramatic even
+  in overcast.
+- Johnston Canyon: the canyon itself is sheltered. Overcast light in a canyon actually
+  improves the images by removing harsh shadows. A genuinely good bad-weather option.
+- Morant's Curve (Bow Valley Parkway): a famous railway bridge over the Bow River with the
+  Rockies behind it. Completely different from a lake, spectacular in moody light.
+
+**Primary: Lake Louise**
+If conditions are similar:
+- Lake Agnes Teahouse trail: the lake above Lake Louise, smaller and quieter, often has
+  different cloud cover than the main lake.
+- Plain of Six Glaciers trail: longer hike but takes you into a completely different terrain.
+- Canmore and the Three Sisters viewpoints: different micro-climate, often 20 to 30 percent
+  better conditions than the park when clouds are sitting low on the peaks.
+
+**Primary: Any Banff summit or alpine meadow**
+If access trails are wet and dangerous or park closures are in effect:
+- Kananaskis Country locations are a 60 to 90 minute drive and frequently have different
+  weather patterns than the Banff corridor. Upper Kananaskis Lake is a strong full-day
+  substitute for any Banff lake location.
+- Canmore town locations (Rundle Forebay, riverside trails) work well in conditions too
+  wet for peak hiking.
+
+**Alberta weather pattern note:** Storms in the Rockies tend to move through quickly.
+A morning of heavy cloud can clear entirely by noon. A backup plan is not always a
+substitution. It is sometimes a timing adjustment. A photographer who knows the
+Rockies will be tracking the radar actively.
+
+## British Columbia Backups
+
+**Primary: Cox Bay or Long Beach, Tofino**
+If conditions are dangerous (high surf advisory, active storm warning):
+- Rainforest Trail A or B: fully sheltered old-growth forest, no wind, dramatic regardless
+  of weather. This is where storm-season elopements go when the ocean is not safe.
+- Tonquin Beach: partially sheltered by headland, more protected than open surf beaches.
+- Hotel/resort location: Wickaninnish Inn has indoor and sheltered outdoor ceremony spaces.
+
+**Primary: Sea to Sky Gondola (Squamish)**
+If gondola is closed due to wind:
+- Shannon Falls: 335m cascade, always accessible, dramatic regardless of gondola status.
+- Squamish Valley forest locations: enclosed and sheltered.
+- Stawamus Chief base-level viewpoints: accessible and dramatic even without summit access.
+
+## Quebec City Backup
+
+Honestly, rain improves Old Quebec. Wet cobblestones reflect the gas lamp lights. The
+buildings darken to a richer stone colour. Umbrellas in a narrow historic alley create one
+of the most photogenic conditions possible. The backup plan in Quebec City is almost
+always "proceed as planned and embrace the rain."
+
+The exception: extreme cold with wind in January and February. In those conditions,
+having a confirmed indoor ceremony space (a heritage hotel room, a small private dining
+room at a historic restaurant) as backup is worth arranging in advance.
+
+## Nova Scotia Backups
+
+**Primary: Peggy's Cove**
+If swell is high and warning signs are posted (they are taken seriously):
+- Lunenburg waterfront: a UNESCO Heritage Site with colourful buildings and a sheltered
+  harbour. Completely different look but equally photogenic.
+- Chester or Mahone Bay: small heritage towns on the South Shore with excellent coastal
+  character.
+- Black Rocks Beach (near Peggy's Cove): slightly sheltered alternative with similar
+  granite boulder character.
+
+**Primary: Cape Split or Skyline Trail**
+If trails are closed or conditions are unsafe at height:
+- Ingonish Beach (Cape Breton): accessible, coastal, beautiful.
+- Cabot Trail roadside viewpoints: accessible from the car, multiple dramatic coastal
+  pull-offs with no trail required.
+
+## Newfoundland Backups
+
+**Primary: Gros Morne Mountain Summit**
+If weather closes the mountain trail:
+- The Tablelands: accessible from the parking lot, dramatic in any weather, the rust-orange
+  rock actually photographs better in overcast than in direct sun.
+- Western Brook Pond Fjord viewpoints: accessible from the main trail without the summit
+  approach, still extraordinary.
+- Lobster Cove Lighthouse: always accessible, photogenic in all conditions.
+
+**Primary: Cape St. Mary's**
+If fog is complete (which happens frequently):
+- Arches Provincial Park: distinctive rock arch accessible from the parking lot.
+- Dungeon Provincial Park: collapsed sea cave accessible via short trail.
+- Twillingate headlands: multiple accessible clifftop viewpoints.
+
+**Newfoundland general note:** Fog in Newfoundland is atmospheric and creates images that
+look unlike anywhere else. The backup plan in Newfoundland is often to find a location
+where the fog works for you rather than trying to escape it.
+
+---
+
+# PART NINE: THE ANNOUNCEMENT PLAYBOOK
+
+The logistics of an elopement are straightforward. The human dynamics are not. The
+announcement is where most couples feel the most anxiety, and almost no elopement guide
+addresses it honestly.
+
+This section is for the guide, written as direct advice to couples.
+
+## Before the Elopement: Who to Tell in Advance
+
+You do not owe anyone advance notice of your own marriage. That said, there are practical
+reasons to tell certain people before the day, and there are situations where telling no one
+in advance is the right call. Both are legitimate.
+
+**Consider telling in advance:**
+Your two required witnesses (if you are using friends or family rather than witnesses
+arranged by your officiant or photographer). They need to be at the ceremony location,
+on time, with valid ID. They also now share a secret with you, which some couples find
+meaningful and others find stressful.
+
+Anyone whose absence from the ceremony would meaningfully damage your relationship with
+them and who would feel more hurt by finding out after than by knowing in advance.
+
+Anyone who might independently discover it before you announce (small towns, shared
+social circles, family members who talk frequently).
+
+**Consider not telling in advance:**
+Anyone who will try to talk you out of it or who will make the planning period emotionally
+expensive. The elopement is happening. Input at this stage is not useful.
+
+Anyone who you believe will tell others before you are ready to announce.
+
+The decision of how many people know in advance is about your relationship dynamics,
+not about any rule.
+
+## The Announcement: Timing
+
+**Option A: Same day or within 24 hours.**
+This is the most common choice. The emotion is still fresh. The photos are not ready yet,
+which means the announcement is not accompanied by images. This option prioritizes honesty
+over presentation. If your family finds out from social media before you have told them
+personally, this is the timeline where that risk is highest.
+
+**Option B: After the honeymoon, with photographs.**
+This approach allows you to control the entire presentation. You come home, you share the
+news, and you share images that show exactly what the day was. The delay also allows for
+any initial emotional reaction from family to happen while you are not present for it.
+The disadvantage: if someone in your circle discovers it during the honeymoon period and
+tells others before you do, you lose control of the narrative.
+
+**Option C: A phased announcement.**
+Tell immediate family within 24 hours, then close friends within a few days, then social
+media when photos are ready. This is the most logistically complex but allows for personal
+conversations to happen before the public announcement. It also requires everyone told early
+to stay quiet for the intermediate period.
+
+## How to Frame the Conversation with Family
+
+The common mistake is framing the elopement as something done to the family. It was not.
+It was a decision made for the marriage. The distinction matters.
+
+Language that works:
+
+"We got married. We wanted the day to be entirely ours, and this is what that looked like.
+We cannot wait to celebrate with you."
+
+"This was the most us thing we could have done. We are so happy and we wanted you to be
+the first to know."
+
+"We know this is not what you may have expected. It was exactly what we needed it to be."
+
+Language to avoid:
+
+Any framing that positions the elopement as an apology. "We are sorry we did not invite
+you" implies the elopement was a mistake. It was not.
+
+Any framing that invites debate. "We decided this was the right decision for us" is a
+statement. "We felt like this was maybe the right choice, do you think so?" opens a
+negotiation that has no useful endpoint.
+
+## Handling Common Reactions
+
+**"I am hurt I was not there."**
+Acknowledge the feeling without reversing your position. "I understand. We wanted you to
+know that the day itself was about us, not about excluding you. We want to celebrate with
+you soon." Then plan a celebration dinner or gathering.
+
+**"You should have had a real wedding."**
+This is an opinion, not a fact, and it does not require a counter-argument. "We did have
+a real wedding. It was extraordinary. Come see the photos."
+
+**"I cannot believe you did this without telling me."**
+"We made this choice for our marriage. We are telling you now because you are important to
+us." Full stop.
+
+The general principle: respond once, clearly, and without defensive justification. Defending
+the decision repeatedly signals that you are uncertain about it. You are not uncertain. Move
+toward celebration.
+
+## The Social Media Reveal
+
+The image selection for the announcement post matters more than the caption. The image
+should do the emotional work. The caption should be short.
+
+What the image should communicate: joy, us-ness, the specific character of the location.
+Not: here is a technically perfect bridal portrait. A moment. A laugh. The two of them in
+the context of wherever they were.
+
+Captions that work well:
+
+"We got married. [Location]. [Date]. It was everything."
+
+"Turns out we eloped. [A line about the location or the day that is specific to them]."
+
+"[Their names], [Date]. We did it."
+
+Short. Specific. Confident. No explanation required in the caption.
+
+Timing: post when your photographer sends sneak peek images, typically 48 to 72 hours
+after the elopement. Do not post a phone photo from the day unless the overall quality
+of the announcement matters less than the immediacy. For most couples, waiting 48 hours
+for a real image is worth it.
+
+## The Celebration Event
+
+The most effective way to handle family feelings about missing the ceremony is to give
+them something to attend. A celebration dinner, a backyard party, a restaurant reservation
+for the extended family, two to four weeks after the elopement, positions the event as
+addition rather than replacement.
+
+Frame it as: "We want to celebrate with you. Here is the when and where."
+
+Not as: "We are having a party to make up for not having a wedding."
+
+The celebration event does not need to replicate wedding traditions. It needs to be a
+gathering that makes the important people in your life feel included in your marriage.
+That is different from making them feel included in the ceremony, which was not theirs
+to be included in.
+
+---
+
+# PART TEN: CURATED VENDOR DIRECTORY
+
+This directory is organized by category, then by region. Every vendor listed here has been
+identified through research as a specialist in outdoor, adventure, or destination elopements
+in Canada. This is not an exhaustive list. It is a starting point organized for easy use.
+
+All fees, availability, and service details should be confirmed directly with each vendor,
+as pricing and coverage areas change.
+
+---
+
+## OFFICIANTS AND MARRIAGE COMMISSIONERS
+
+### National Coverage
+
+**All Seasons Weddings**
+Coverage: Ontario, Quebec, Nova Scotia, British Columbia, Alberta, and internationally.
+25 years of service. Secular and multi-faith ceremonies. Strong choice for couples who want
+one point of contact across provincial lines.
+Website: allseasonsweddings.com
+
+**Young Hip & Married**
+Coverage: Canada-wide, with strong presence in BC and Alberta.
+Well-known for personality-forward ceremonies tailored to each couple. Offer a range of
+ceremony styles from minimalist to narrative. Popular in the Rockies and BC coast.
+Website: younghipandmarried.com
+
+### British Columbia
+
+**Vancity Officiant**
+Coverage: All of British Columbia.
+Secular, multilingual, and multicultural ceremonies. Vancouver-based with travel to all
+BC elopement locations including Whistler, Squamish, Tofino, and Vancouver Island.
+Website: vancityofficiant.com
+
+### Alberta and the Canadian Rockies
+
+**Canmore Brides (Aydin Odyakmaz)**
+Coverage: Banff, Canmore, Lake Louise, Jasper, Kananaskis.
+One of the most experienced marriage commissioners in the Rockies. Knows the permit
+landscape and the logistics of remote ceremony locations well.
+Website: canmorebrides.com
+
+**Be Hitched Alberta**
+Coverage: Banff, Jasper, Canmore, and surrounding areas.
+Specializes in elopements and intimate ceremonies. Known for calm, grounding ceremony
+presence in outdoor settings.
+Website: behitched.ca
+
+### Quebec
+
+**Love is Nord**
+Coverage: Quebec City, Charlevoix, and surrounding region.
+English-French bilingual officiant services with deep knowledge of Quebec's unique
+20-day legal notice requirement. Offer elopement planning support alongside officiating.
+Website: loveisnord.com
+
+### Newfoundland
+
+**Newfoundland Wedding Officiant (Ren)**
+Coverage: All of Newfoundland and Labrador.
+Government-authorized marriage commissioner who specializes in outdoor and coastal
+ceremonies across Newfoundland, including Gros Morne, the Avalon Peninsula, and
+the Bonavista area.
+Website: newfoundlandweddingofficiant.carrd.co
+
+---
+
+## FLORISTS (ELOPEMENT SPECIALISTS)
+
+### British Columbia
+
+**Elope BC**
+Coverage: Lower Mainland, Vancouver Island, Okanagan.
+Offers custom elopement florals as part of their curated elopement packages. Strong
+understanding of what works in outdoor and adventure elopement contexts.
+Website: elopebc.ca
+
+**Amore Adventures**
+Coverage: BC and Alberta.
+Full-service elopement company with an in-house florist creating bespoke bouquets and
+boutonnieres designed for outdoor conditions and travel. Known for botanically informed,
+organic-looking arrangements.
+Website: amoreadventures.ca
+
+### Alberta and the Canadian Rockies
+
+**Alpenflora**
+Coverage: Jasper and Canmore, with travel to Banff, Lake Louise, and Kananaskis.
+Mountain elopement specialists. Arrangements designed with the alpine environment in mind:
+wildflower-influenced, texture-forward, and built to travel well on trail approaches.
+Website: alpenflora.ca
+
+**Flowers by Janie**
+Coverage: Calgary, Banff, Canmore, Lake Louise.
+Award-winning studio with significant experience in Banff elopement florals. Strong
+reputation for arrangements that read well against mountain backdrops.
+Website: flowersbyjanie.com
+
+**FaBLOOMosity**
+Coverage: Edmonton, with travel across Alberta.
+Designers work directly with eloping couples to create custom pieces. Notable for
+commitment to arrangements that travel well and can be hiked to remote ceremony locations.
+Website: fablooomosity.com
+
+### Ontario
+
+**Wild North Flowers**
+Coverage: Toronto and surrounding area.
+Voted best florist in Toronto consistently since 2017. Offers an a la carte wedding
+flower service built for elopements and city hall ceremonies. Strong on locally-sourced,
+seasonal arrangements.
+Website: wildnorthflowers.com
+
+---
+
+## HAIR AND MAKEUP ARTISTS (TRAVEL-SPECIALIST)
+
+### Adventure Specialist (Canada-Wide)
+
+**A Vow to Artistry**
+Coverage: Canadian Rockies, BC coast, and destination travel.
+Specializes specifically in adventure elopements. Uses cordless styling tools and
+waterproof, long-wear products rated for wind, moisture, and outdoor conditions.
+Known for preparing full emergency kits including extra bobby pins, grip spray, and
+touch-up essentials for remote locations.
+Website: avowtoartistry.com
+
+### British Columbia
+
+BC-based artists with travel availability can be sourced through:
+- Bridal Resources BC directory: bridalresources.com/Canada/BC/Hair_and_Beauty
+- Local Facebook wedding groups for Whistler, Tofino, and Vancouver Island have the
+  most up-to-date artist recommendations with recent portfolio work.
+
+### Alberta and the Canadian Rockies
+
+**Makeup by Miss Lu (Aprille Lu)**
+Coverage: Calgary, Cochrane, Banff, Canmore, Lake Louise, and mountain venues.
+Mobile on-location service. Strong experience with outdoor bridal looks and the specific
+challenges of mountain light and elevation.
+Website: makeupbymisslu.com
+
+**Perfection Hair and Makeup by Erika**
+Coverage: Calgary and surrounding area, with travel.
+Mobile studio. Wedding and elopement specialist.
+Website: perfectionhairandmakeup.com
+
+---
+
+## VIDEOGRAPHERS (ELOPEMENT SHORT FILM SPECIALISTS)
+
+### British Columbia and Alberta
+
+**The Wild Vow**
+Coverage: Banff, Canmore, and BC destinations.
+Adventure elopement specialists who produce cinematic short films with a documentary-style
+approach. Strong on emotional narrative and landscape integration.
+Website: thewildvow.com
+
+**Mike and Naty**
+Coverage: Canadian Rockies (Banff, Canmore, Lake Louise, Moraine Lake, Jasper).
+Combined photography and videography team based in the Rockies. Advantage: one team for
+both deliverables, which simplifies logistics and coordination.
+Website: mikeandnaty.ca
+
+**Rocky Mountain Photo Co. (Lindsay Copeland)**
+Coverage: Banff, Canmore, Lake Louise, beyond.
+Photography-led team that incorporates video. Known for cinematic, landscape-first
+storytelling with strong emotional moments.
+Website: rockymountainphoto.co
+
+### Alberta
+
+**Cinema Captures**
+Coverage: Alberta and nationally.
+Multi-award-winning videography company with a documentary-meets-editorial approach.
+Edgy and emotionally visceral film style. For couples who want a film that feels like
+a short cinema piece rather than a highlight reel.
+
+---
+
+## HELICOPTER COMPANIES
+
+### Canadian Rockies (Banff and Canmore)
+
+**Alpine Helicopters**
+The primary commercial helicopter operator in the Banff and Canmore area. Elopement
+package priced by group weight (maximum 850lbs per group). One-hour stop at remote
+ceremony locations. Pilot remains on-site. Access to locations including Marvel Pass and
+remote alpine zones not reachable by trail.
+Website: alpinehelicopter.com
+
+**Rockies Heli Canada**
+Canmore-based. Elopement packages include 3 helicopter seats (couple plus photographer),
+scenic flight, and up to 2 hours at the remote ceremony location. Coordinates with
+local officiants for legally binding ceremonies in the field.
+Website: rockiesheli.com
+
+### Whistler and Sea to Sky
+
+**Blackcomb Helicopters**
+The primary helicopter operator in the Whistler area. Access to Rainbow Glacier
+(year-round), Beverly Lake (summer), Ipsoot Glacier (summer), Marriage Lake (summer),
+and additional remote zones. Partnered with multiple Whistler elopement planners.
+Website: blackcombhelicopters.com
+
+### Tofino
+
+**Atelo Helicopters**
+The only helicopter operation based in Tofino. Access to remote coastal zones and
+old-growth areas not reachable by trail. For Tofino elopements requiring aerial access
+to completely private ceremony sites.
+
+---
+
+## RECOMMENDED ACCOMMODATION (THE ELOPEMENT NIGHT STAY)
+
+Where you stay on the night of your elopement matters. These properties have been selected
+for their setting, their proximity to ceremony locations, and their capacity to make the
+night feel like the significant thing it is.
+
+### Canadian Rockies
+
+**Fairmont Banff Springs**
+The "Castle in the Rockies." Historic 1888 hotel with recent renovations that preserved
+the character. 768 rooms, full spa, multiple dining options. The Rundle Bar and the dining
+rooms have exceptional mountain views. Expensive, but the arrival experience alone is worth
+the category.
+Location: Banff townsite, 10 minutes from Banff Avenue.
+Notable: the hotel itself photographs magnificently for portrait sessions.
+
+**Fairmont Chateau Lake Louise**
+Direct access to Lake Louise. The most celebrated hotel in Banff National Park. Dining at
+Walliser Stube or the Lake Louise Station Restaurant. The lake view from the hotel rooms
+in early morning is extraordinary.
+Location: Lake Louise village. Lake Louise is a 10-minute walk from the front entrance.
+
+**Moraine Lake Lodge**
+The only property with direct vehicle access to Moraine Lake. Staying here is the only
+way to guarantee access to the lake outside of shuttle hours, which means private sunrise
+and sunset access. Very limited availability. Books out months in advance. Worth planning
+your entire date around availability here.
+Location: Moraine Lake Road, directly at the lake.
+
+**Post Hotel and Spa**
+A Relais & Chateaux property in Lake Louise village. 92 rooms, wine cellar with over
+25,000 bottles, exceptional dining. Lower profile than the Fairmont and more intimate.
+Strong choice for couples who want world-class quality without the Fairmont's scale.
+Location: Lake Louise village.
+
+**Buffalo Mountain Lodge**
+Situated on Tunnel Mountain above Banff townsite, surrounded by 9 acres of forest.
+Log-built, fire-pit central, immediate wilderness feel. An elopement package is offered
+that includes one night, a 3-course dinner for two, and breakfast.
+Location: Tunnel Mountain Road, Banff.
+
+### British Columbia
+
+**Wickaninnish Inn, Tofino**
+The definitive Tofino property. Perched on the rocks of Chesterman Beach with
+floor-to-ceiling windows and fireplaces in every room. Storm-watching from bed is the
+signature Wickaninnish experience. The Pointe Restaurant is one of the better dining
+experiences on Vancouver Island. The inn offers an elopement package that includes 3 to 4
+nights accommodation, a 5-course tasting menu dinner, brunch, venue fee, ceremony site
+coordination, and approximately 50 professional photographs.
+Location: Chesterman Beach, Tofino.
+
+**Long Beach Lodge Resort, Tofino**
+On Cox Bay, directly above the surf beach. Rougher and more exposed than Wickaninnish,
+which means better storm watching and more dramatic window views. Strong dining with Pacific
+Rim menu and a great bar.
+Location: Cox Bay, Tofino.
+
+**Nita Lake Lodge, Whistler**
+A boutique lakeside property at Nita Lake, 10 minutes south of Whistler Village. Quieter
+and more intimate than the Village properties. Private boat dock, lake access, and a train
+station directly adjacent (the Rocky Mountaineer stops here). Spa and a strong restaurant.
+Location: Creekside, Whistler.
+
+### Quebec
+
+**Fairmont Le Chateau Frontenac, Quebec City**
+The most iconic building in Quebec City and one of the most photographed hotels in the
+world. Chateau-style architecture, 611 rooms, and a position on the cliff above the St.
+Lawrence that makes every window view significant. The hotel itself is a ceremony backdrop.
+Location: Old Quebec, rue Saint-Louis.
+
+**Fairmont Le Manoir Richelieu, La Malbaie, Charlevoix**
+125-year-old grand resort on the cliffs of Charlevoix above the St. Lawrence. Extensive
+outdoor ceremony terraces with river views, formal gardens, a spa, and a casino. For couples
+eloping in the Charlevoix region, this is the most complete property.
+Location: La Malbaie, Charlevoix. 90 minutes from Quebec City.
+
+### Nova Scotia and Cape Breton
+
+**Cabot Cape Breton**
+A resort property on the Cape Breton Highlands with cliff-top siting above the Atlantic.
+Known internationally for its golf courses, but the lodge accommodation, spa, and restaurant
+are exceptional regardless. The views from the rooms and dining area over the water are
+among the best available in Atlantic Canadian lodging.
+Location: Inverness, Cape Breton Island.
+
+**White Point Beach Resort**
+South Shore Nova Scotia, on a private beach with cottages directly on the Atlantic.
+More casual and intimate than Cabot. Strong choice for couples who want a quiet, private
+elopement night on the Nova Scotia coast without a resort scale property.
+Location: White Point, near Liverpool, Nova Scotia.
+
+### Newfoundland
+
+**Fogo Island Inn**
+One of the genuinely singular hotels in the world. Built on stilts above the rocks on
+Fogo Island's northeastern shore. 29 suites, all with Atlantic views. All meals included.
+The design, the art program, the connection to the island community, and the raw remoteness
+of the location combine to create an experience that has no equivalent in Canada. The island
+is reached by ferry from the Newfoundland mainland.
+Location: Joe Batt's Arm, Fogo Island, Newfoundland.
+
+**Murray Premises Hotel, St. John's**
+A converted 19th-century waterfront warehouse in downtown St. John's harbour. Boutique,
+heritage-character, and positioned in the most walkable part of the city. Strong base for
+a St. John's elopement with access to Signal Hill and the harbour on foot.
+Location: St. John's waterfront.
+
+---
+
+## ADDITIONAL VENDOR RESOURCES
+
+For regions or categories where this directory does not have a specific recommendation,
+the following resources are reliable starting points for finding vetted vendors:
+
+- WeddingWire Canada (weddingwire.ca): province-specific vendor search with verified reviews.
+- Rocky Mountain Bride (rockymountainbride.com): Alberta and BC-specific vendor directory
+  with editorial content that surfaces quality vendors in the Rockies market.
+- Bridal Resources Canada (bridalresources.com): organized by province and service category.
+- Love is Nord vendor recommendations: for Quebec-specific vendors across all categories,
+  their blog and planning guides are consistently reliable.
+
+---
+
 *Research compiled June 2026. All permit fees, licence costs, and photographer pricing
 should be verified directly with Parks Canada, provincial authorities, and individual
 photographers before booking. Regulations and pricing change annually.*
