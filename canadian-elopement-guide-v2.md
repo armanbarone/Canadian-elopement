@@ -2140,3 +2140,188 @@ the following resources are reliable starting points for finding vetted vendors:
 *Research compiled June 2026. All permit fees, licence costs, and photographer pricing
 should be verified directly with Parks Canada, provincial authorities, and individual
 photographers before booking. Regulations and pricing change annually.*
+
+---
+
+# PART ELEVEN: WORKING WITH THIS PHOTOGRAPHER
+
+## Pricing and Packages
+
+> NOTE TO DESIGNER: This section is the CTA layer at the back of the PDF.
+> It should feel distinct from the guide content: different background treatment,
+> possibly darker or textured, and visually positioned as "now that you have the
+> information, here is the person who can execute it." The tone shifts from
+> educational to personal. Use a portrait of the photographer somewhere in this spread.
+
+---
+
+### Why This Guide Exists
+
+Most elopement photographers hand you a price list and a mood board. This guide exists
+because an elopement is not a photoshoot. It is a logistical event in a foreign environment
+with legal requirements, permit considerations, seasonal windows, weather variables, and
+vendor coordination that most couples are navigating for the first time.
+
+The photographers who do this work well are not just good at photography. They are good at
+running an elopement day, which is a different skill set entirely.
+
+This guide reflects what years of shooting elopements across Canada has taught: the couples
+who have the best experience are the ones who understood what they were getting into before
+they got into it. That is what this guide is for.
+
+---
+
+### The Packages
+
+Three tiers. No hidden fees. Travel within Canada is discussed at booking and baked into
+the final number before anything is signed.
+
+---
+
+**THE ELOPEMENT | $2,500**
+
+For couples who know what they want and need someone to execute it cleanly.
+
+What is included:
+- 4 hours of coverage at your ceremony location
+- 250 to 350 fully edited high-resolution images
+- Private online gallery with full download rights
+- Personal print release (print at any lab, share anywhere, no watermark)
+- Pre-elopement planning call to lock in location, timing, and logistics
+- Custom timeline designed around the best light at your specific site
+- Permit guidance and access logistics (what to book, when, how)
+- Sneak peek delivery within 72 hours, full gallery within 5 weeks
+
+Best for: couples eloping locally or within their home province, one primary ceremony
+location, straightforward logistics.
+
+---
+
+**THE ADVENTURE | $4,000**
+
+For couples who want the full day and the announcement content to go with it.
+
+Everything in The Elopement, plus:
+- 8 hours of coverage across one or two locations
+- 400 to 550 fully edited high-resolution images
+- Pre-elopement announcement session, complimentary (value $650)
+  This session happens before your elopement day in a separate setting and creates
+  the content you need to announce your plans. Different location, different outfits,
+  a completely different visual story from the wedding day itself. Couples use this
+  for the social media reveal, for family announcement cards, and for their own album.
+  Scheduling and location are coordinated at booking.
+- Vendor recommendations and coordination (officiant, florals, hair and makeup)
+- Detailed location scouting notes and photographer-specific tips for your exact sites
+
+Best for: couples travelling to a destination location within Canada, couples who want
+a complete content package including announcement material, anyone eloping in the Rockies,
+BC coast, or Atlantic provinces.
+
+---
+
+**THE JOURNEY | $6,000**
+
+For couples who want to make the whole trip the event.
+
+Everything in The Adventure, plus:
+- Full day coverage (10 to 12 hours) with flexibility to move between locations
+- 600 to 800 fully edited high-resolution images
+- Second shooter included for the ceremony portion of the day
+- Pre-elopement announcement session in a premium or travel location (photographer
+  travels to you for the session if you are not local)
+- Priority scheduling and extended planning support from inquiry to delivery
+- Gallery delivery within 4 weeks, expedited sneak peek within 24 hours
+
+Best for: multi-location elopements, couples crossing multiple provinces, elopements
+that involve significant hiking, helicopter access, or complex permit requirements,
+and couples who want the most complete documentation possible of the full day.
+
+---
+
+### The Pre-Elopement Announcement Session: How It Works
+
+This is the piece of this offer that does not exist elsewhere in the Canadian elopement
+market. Here is the problem it solves.
+
+You are eloping. You have your date, your location, your photographer. At some point
+before the elopement, you are going to tell people. And when you tell people, everyone
+immediately asks: "Can I see photos?"
+
+If the only images you have are from the elopement day itself, you are either announcing
+with phone photos, or you are waiting until after the day to tell anyone. Neither is ideal.
+
+The announcement session creates a third option. It happens before the elopement, in a
+completely different setting from the wedding day. You get 1 to 2 hours of photography in
+a beautiful location, you walk away with 80 to 120 edited images in a different visual
+world from what your elopement photos will look like, and you have content ready to use
+the moment you are ready to share the news.
+
+It also solves a practical elopement photography problem: couples who have never been
+photographed together are often stiff for the first 30 to 45 minutes of any session,
+regardless of how relaxed they feel. The announcement session is where that awkwardness
+gets burned off, which means by the time the elopement day arrives, the comfort level
+between the photographer and the couple is already established. The elopement images
+are better for it every single time.
+
+Logistics: the session is scheduled within the 6 months leading up to the elopement.
+Location is agreed upon at booking and should be within reasonable travel of either the
+elopement location or the couple's home base. For Adventure package clients, the session
+happens within a location the photographer can reach without a separate travel commitment.
+For Journey package clients, the photographer travels to the session.
+
+---
+
+### What Sets This Apart
+
+The Canadian elopement market has a lot of photographers who are technically skilled and
+visually strong. The differentiation is not in the images. It is in everything around them.
+
+**Country-wide knowledge, not just one park.**
+Banff is well-covered. Every photographer in Alberta knows Moraine Lake. What is harder
+to find is someone who knows what conditions look like at Burntcoat Head on the Bay of
+Fundy in October, what the light does at Western Brook Pond Fjord in Gros Morne at
+4pm, and what permit application you need to submit before shooting commercially in
+Pacific Rim National Park. This guide is evidence of that depth. Couples who are not
+eloping in the Rockies deserve the same level of expertise and planning support.
+
+**Planning is part of the service, not an add-on.**
+Every package includes the logistics work: the permit guidance, the timeline design, the
+vendor coordination, the location research. There is no tier where you get photographs but
+have to figure out the rest yourself. The day works because the preparation works.
+
+**The announcement session is a strategy, not a gift.**
+Other photographers offer free engagement sessions as a relationship-building bonus.
+The announcement session in this offer exists because it solves a specific problem couples
+face when eloping: what do you post before the wedding, and how do you walk into your
+elopement day with a photographer who already knows how you move. It is a deliverable
+with a purpose.
+
+**No surprises in the contract.**
+Travel is discussed and agreed on before signing. The number of edited images is a
+guaranteed minimum, not an estimate. The delivery timeline is stated and met. If permits
+are required and the permit is denied for a specific location, there is a plan in place
+before the day. Couples who have worked with photographers who do not address these
+things in advance know exactly why this matters.
+
+---
+
+### Booking
+
+Availability for peak season (Rockies: July to September, Tofino storm season: October
+to February, Ontario fall colour: late September to October) fills 9 to 12 months in
+advance. Off-season and shoulder season dates are more flexible.
+
+Booking requires a 40 percent deposit to hold the date. The remaining 60 percent is due
+30 days before the elopement.
+
+The first step is a conversation. Not a form, not a questionnaire. A call or video chat
+where the plan comes together, the logistics get sorted, and both sides confirm the fit
+before anything is signed.
+
+[CONTACT / BOOKING LINK - INSERT HERE]
+
+---
+
+> DESIGNER NOTE: End the PDF here. The final spread should be full-bleed with a strong
+> image from one of the regions covered in the guide, the photographer's name and contact
+> information, and nothing else. Clean exit. No footer clutter.
